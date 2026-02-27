@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.local
+dist/
+.next/
+.turbo/
+
+# macOS metadata files
+._*
+.DS_Store
+
+# assessment doc
+Rival Assesment.md
+
+# root lock file
+/package-lock.json
