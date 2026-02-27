@@ -53,7 +53,7 @@ export default function BlogPage({ params }: { params: Promise<{ slug: string }>
             const status = await getLikeStatus(data.id);
             setLiked(status.liked);
           } catch {
-            // silently fail - not critical
+            // it's okay if this fails
           }
         }
       })

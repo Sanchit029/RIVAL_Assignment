@@ -5,7 +5,7 @@ import { ConfigService } from '@nestjs/config';
 import { PrismaService } from '../prisma/prisma.service';
 
 // This strategy validates JWT tokens from the Authorization header
-// Passport will automatically call validate() with the decoded token payload
+// Passport calls this function with the data from the token
 @Injectable()
 export class JwtStrategy extends PassportStrategy(Strategy) {
   constructor(
